@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoTrip - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/f30fac2c61.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <nav>
+        <div class="logo"><h1>Go<span>Trip</span></h1></div>
+        <ul>
+            <li><a href="#index.html">Home</a></li>
+            <li><a href="#packages.html">Packages</a></li>
+            <li><a href="#contact.html">Contact</a></li>
+            <li><a href="login.html" class="active">Login</a></li>
+            <li><a href="signup.html">Signup</a></li>
+        </ul>
+    </nav>
+
+    <section class="login-section">
+        <div class="login-box">
+            <h2>Login to GoTrip</h2>
+            <form action="login.php" method="POST">
+                <input type="text" name="userid" placeholder="User ID" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit" class="btn">Login</button>
+                <p class="switch-link">Don't have an account? <a href="signup.html">Sign up</a></p>
+            </form>
+            
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 GoTrip. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
